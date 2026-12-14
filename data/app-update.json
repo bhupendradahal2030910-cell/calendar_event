@@ -1,8 +1,9 @@
 {
-  "version": "1.2.32",
+  "version": "1.2.38",
   "notes": [
     "Nepali Calendar, Now Truly Global.",
-    "Experience Nepali Calendar worldwide! Set your current city or location to see accurate local dates, Tithi, Panchang, festivals, and calendar details based on your area's local time."
+    "Improved calendar date handling across different countries and time zones.",
+    "Improved app performance and user experience"
    
     
   ]
