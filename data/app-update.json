@@ -1,8 +1,10 @@
 {
-  "version": "1.2.49",
+  "version": "1.2.50",
   "notes": [
+    "Added FM Radio for live listening.",
+    "Added News for the latest updates.",
     "Nepali Calendar, now truly global.",
-    "New premium look with a better dark mode.",
-    "Faster, smoother and more reliable."
+    "A premium look with an enhanced dark mode.",
+    "Faster, smoother and more reliable performance."
   ]
 }
